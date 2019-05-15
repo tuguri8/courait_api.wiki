@@ -12,7 +12,7 @@
 | 식품          | food               |
 | 스포츠/레저   | sports             |
 | 생활/건강     | life               |
-| 여행/문화     | Culture            |
+| 여행/문화     | culture            |
 
 ### 식품 하위 카테고리
 
@@ -28,7 +28,7 @@
 | 아이스크림        | icecream           |
 | 냉동/간편조리식품 | frozen             |
 | 가공식품          | gagong             |
-| 건강식품          | Health             |
+| 건강식품          | health             |
 
 
 
