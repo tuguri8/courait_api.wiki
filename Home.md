@@ -38,7 +38,7 @@
 
 - **[월 단위 지출 내역 조회](./readme_img/updateUser.md)**
 
-- ```
+  ```
   [GET] /history/month?year={year}&month={month} (+x-access-token)
   ```
 
