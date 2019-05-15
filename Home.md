@@ -159,7 +159,7 @@
 
 - **[회원 지출 내역 조회](./readme_img/updateSocket.md)**
 
-- ```
+  ```
   [GET] /admin/history?phone={phone}
   ```
 
