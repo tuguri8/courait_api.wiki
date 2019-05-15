@@ -49,11 +49,10 @@
   (+x-access-token)
   ```
 
-- **[전월 대비 지출 조회](./전월-대비-지출-조회)```
-  [GET] /history/prev?month={month} (+x-access-token)
+- **[전월 대비 지출 조회](./전월-대비-지출-조회)**
 
   ```
-  
+  [GET] /history/prev?month={month} (+x-access-token)
   ```
 
 - **[분류별 지출 금액, 내역 조회](./분류별-지출-금액,-내역-조회)**
