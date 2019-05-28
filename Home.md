@@ -85,6 +85,18 @@
   [POST] /history/new (+x-access-token)
   ```
 
+- **[지출 내역 엑셀로 내보내기](./지출-내역-엑셀로-내보내기)**
+
+  ```
+  [GET] /history/excel (+x-access-token)
+  ```
+
+- **[지출 내역 엑셀로 내보내기(모바일)](./지출-내역-엑셀로-내보내기(모바일))**
+
+  ```
+  [GET] /history/excelmobile (+x-access-token)
+  ```
+
 #### user
 
 - **[사용자 설정 예산 조회](./사용자-설정-예산-조회)**
